@@ -2,7 +2,7 @@
 
 Solution Architect · AWS serverless, microservices and event-driven backend systems.
 
-**Live site:** https://USERNAME.github.io
+**Live site:** https://zeeshan-mahar.github.io/
 
 A single-file static site. No build step, no dependencies, no framework — `index.html`
 contains the markup, styles and scripts, with the hero portrait embedded inline.
